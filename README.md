@@ -1,16 +1,10 @@
-# tellwatch
+![Tellwatch](docs/cover.svg)
 
-Find online poker players whose decisions track cards they should not be able to see.
+<p><b>Find online poker players whose decisions track cards they should not be able to see.</b><br>A player who sees hidden cards (through a compromised client, a leaked feed, an insider account or a partner at the table) folds more often when secretly beaten and pushes harder when secretly ahead. Tellwatch measures exactly that, decision by decision, from ordinary hand histories that include every player's hole cards, as operators keep them.</p>
 
-A player who sees hidden cards (through a compromised client, a leaked feed, an insider
-account or a partner at the table) folds more often when secretly beaten and pushes harder
-when secretly ahead. tellwatch measures exactly that, decision by decision, from ordinary
-hand histories that include every player's hole cards, as operators keep them.
+![Tellwatch on another team's simulated set: 5 of 6 planted cheaters flagged, none of 114 honest players](docs/hero.webp)
 
-![Planted cheaters against 114 honest players](docs/a5-sim-selective.png)
-
-*On a public simulated set built by another team's tool, tellwatch flags 5 of the 6 planted
-cheaters and none of the 114 honest players. Details under [Results](#results).*
+*On a public simulated set built by another team's tool, tellwatch flags 5 of the 6 planted cheaters and none of the 114 honest players. Details under [Results](#results).*
 
 ## Quick start
 
