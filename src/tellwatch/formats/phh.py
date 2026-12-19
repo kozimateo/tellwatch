@@ -7,10 +7,9 @@ Only no-limit hold'em ("NT") hands are read. A `.phh` file holds one hand; a
 from __future__ import annotations
 
 import datetime as dt
+import tomllib
 from collections.abc import Iterator
 from pathlib import Path
-
-import tomllib
 
 from tellwatch.cards import parse_cards
 from tellwatch.hand import Action, Hand, Kind, Street
@@ -35,7 +34,7 @@ def _time(d: dict, fallback: float) -> float:
         if isinstance(t, str):
             t = dt.time.fromisoformat(t)
         stamp = dt.datetime(
-            d["year"], d["month"], d["day"], t.hour, t.minute, t.second, tzinfo=dt.timezone.utc
+            d["year"], d["month"], d["day"], t.hour, t.minute, t.second, tzinfo=dt.UTC
         )
         return stamp.timestamp()
     return fallback

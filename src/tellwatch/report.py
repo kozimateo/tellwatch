@@ -22,7 +22,7 @@ def _when(t: float | None, real_time: bool) -> str:
         return ""
     if not real_time:
         return f"hand {int(t) + 1}"
-    return dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime("%Y-%m-%d")
+    return dt.datetime.fromtimestamp(t, dt.UTC).strftime("%Y-%m-%d")
 
 
 def to_markdown(r: Report) -> str:

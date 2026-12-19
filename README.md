@@ -14,7 +14,7 @@ cheaters and none of the 114 honest players. Details under [Results](#results).*
 
 ## Quick start
 
-Requires Python 3.10+ and a C compiler (the hand evaluator is a small C extension).
+Requires Python 3.11+ and a C compiler (the hand evaluator is a small C extension).
 
 ```sh
 git clone https://github.com/kozimateo/tellwatch

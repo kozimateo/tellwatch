@@ -56,7 +56,7 @@ def _hand(lines: list[str], path: Path) -> Hand:
     hand_id = m.group(1)
     stakes = [s for s in re.split(r"[/ ]", m.group(2)) if re.fullmatch(r"\D?[\d.,]+", s)]
     big_blind = _num(stakes[1]) if len(stakes) >= 2 else 1.0
-    when = dt.datetime.strptime(m.group(3), "%Y/%m/%d %H:%M:%S").replace(tzinfo=dt.timezone.utc)
+    when = dt.datetime.strptime(m.group(3), "%Y/%m/%d %H:%M:%S").replace(tzinfo=dt.UTC)
 
     table = ""
     players: list[str] = []

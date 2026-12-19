@@ -197,7 +197,7 @@ def simulate(plan: Plan, out: Path) -> dict:
     rng = random.Random(plan.seed)
     bots = _bots(plan, rng)
     out.mkdir(parents=True, exist_ok=True)
-    epoch = dt.datetime(2026, 1, 1, tzinfo=dt.timezone.utc)
+    epoch = dt.datetime(2026, 1, 1, tzinfo=dt.UTC)
     seed = plan.seed * 1_000_003
     for day in range(plan.days):
         lines: list[str] = []
