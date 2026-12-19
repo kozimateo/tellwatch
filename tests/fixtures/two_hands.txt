@@ -1,0 +1,41 @@
+PokerStars Hand #100: Hold'em No Limit ($0.50/$1.00 USD) - 2026/03/01 12:00:00 UTC
+Table 'Alpha: 1' 6-max Seat #1 is the button
+Seat 1: Ann: B (100.00 in chips)
+Seat 2: Bob (100.00 in chips)
+Seat 3: Cy (100.00 in chips)
+Ann: B: posts small blind $0.50
+Bob: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to Ann: B [Ah Kd]
+Dealt to Bob [7c 7d]
+Dealt to Cy [2s 3s]
+Cy: folds
+Ann: B: raises $2 to $3
+Bob: calls $2
+*** FLOP *** [Ks 7h 2d]
+Bob: checks
+Ann: B: bets $4
+Bob: raises $8 to $12
+Ann: B: calls $8
+*** TURN *** [Ks 7h 2d] [9c]
+Bob: bets $20 and is all-in
+Ann: B: folds
+Uncalled bet ($20) returned to Bob
+Bob collected $30 from pot
+*** SUMMARY ***
+Total pot $30 | Rake $0
+Board [Ks 7h 2d 9c]
+Seat 2: Bob (big blind) collected ($30)
+
+PokerStars Hand #101: Hold'em No Limit ($0.50/$1.00 USD) - 2026/03/01 12:01:00 UTC
+Table 'Alpha: 1' 6-max Seat #2 is the button
+Seat 1: Ann: B (85.00 in chips)
+Seat 2: Bob (115.00 in chips)
+Bob: posts small blind $0.50
+Ann: B: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to Ann: B [Qc Qd]
+Bob: folds
+Uncalled bet ($0.50) returned to Ann: B
+Ann: B collected $1 from pot
+*** SUMMARY ***

@@ -1,0 +1,70 @@
+{
+  "about": "Answer key for the simulated hands. tellwatch never reads this file.",
+  "plan": {
+    "days": 10,
+    "hands_per_day": 1000,
+    "players": 40,
+    "seed": 7,
+    "plants": [
+      {
+        "kind": "table",
+        "share": 1.0
+      },
+      {
+        "kind": "table",
+        "share": 0.3
+      },
+      {
+        "kind": "victim",
+        "share": 1.0
+      },
+      {
+        "kind": "table",
+        "share": 1.0,
+        "start": 0.6
+      }
+    ]
+  },
+  "cheaters": [
+    {
+      "name": "player000",
+      "looseness": 0.005051570021637593,
+      "aggression": -0.019830165215099615,
+      "noise": 0.08509344730398537,
+      "cheat": "table",
+      "share": 1.0,
+      "victim": "",
+      "from_day": 0
+    },
+    {
+      "name": "player001",
+      "looseness": -0.037685831266517734,
+      "aggression": 0.05717640086133784,
+      "noise": 0.05656889169125855,
+      "cheat": "table",
+      "share": 0.3,
+      "victim": "",
+      "from_day": 0
+    },
+    {
+      "name": "player002",
+      "looseness": -0.040140182788299845,
+      "aggression": 0.05148714663788405,
+      "noise": 0.02374956584419849,
+      "cheat": "victim",
+      "share": 1.0,
+      "victim": "player037",
+      "from_day": 0
+    },
+    {
+      "name": "player003",
+      "looseness": 0.02371976622260559,
+      "aggression": -0.036028915285076214,
+      "noise": 0.029071301334386505,
+      "cheat": "table",
+      "share": 1.0,
+      "victim": "",
+      "from_day": 6
+    }
+  ]
+}

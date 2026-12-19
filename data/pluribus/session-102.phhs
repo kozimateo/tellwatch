@@ -1,0 +1,875 @@
+[0]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 2cAc', 'd dh p2 9sTc', 'd dh p3 4c6s', 'd dh p4 Ks2d', 'd dh p5 6dAd', 'd dh p6 Jh5d', 'p3 f', 'p4 f', 'p5 cbr 225', 'p6 f', 'p1 cc', 'p2 cc', 'd db Qs9c4s', 'p1 cc', 'p2 cc', 'p5 cc', 'd db As', 'p1 cc', 'p2 cc', 'p5 cc', 'd db 8d', 'p1 cc', 'p2 cc', 'p5 cbr 337', 'p1 cc', 'p2 f', 'p5 sm 6dAd', 'p1 sm 2cAc']
+hand = 0
+players = ['MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus']
+finishing_stacks = [10112.5, 9775.0, 10000.0, 10000.0, 10112.5, 10000.0]
+
+[1]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 Tc9s', 'd dh p2 9dTs', 'd dh p3 5c6d', 'd dh p4 2cAh', 'd dh p5 6h3c', 'd dh p6 Js6c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 300', 'p2 cc', 'd db Kc2s4d', 'p1 cc', 'p2 cbr 300', 'p1 f']
+hand = 1
+players = ['MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus', 'MrBlue']
+finishing_stacks = [9700, 10300, 10000, 10000, 10000, 10000]
+
+[2]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 3sAd', 'd dh p2 4d8c', 'd dh p3 4cAh', 'd dh p4 3h2d', 'd dh p5 8sTh', 'd dh p6 4hJs', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 350', 'p2 f']
+hand = 2
+players = ['MrWhite', 'MrPink', 'MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde']
+finishing_stacks = [10100, 9900, 10000, 10000, 10000, 10000]
+
+[3]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 3h5d', 'd dh p2 9d5c', 'd dh p3 2cQd', 'd dh p4 Ah9c', 'd dh p5 Td9s', 'd dh p6 2dQc', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 f']
+hand = 3
+players = ['MrPink', 'MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite']
+finishing_stacks = [9950, 10050, 10000, 10000, 10000, 10000]
+
+[4]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 8dJs', 'd dh p2 TcAs', 'd dh p3 Kh3h', 'd dh p4 7dJd', 'd dh p5 5sJh', 'd dh p6 Jc2c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 350', 'p2 cc', 'd db 5cKs4s', 'p1 cc', 'p2 cc', 'd db 7s', 'p1 cbr 525', 'p2 cc', 'd db 6d', 'p1 cc', 'p2 cbr 1312', 'p1 cc', 'p2 sm TcAs', 'p1 sm 8dJs']
+hand = 4
+players = ['MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite', 'MrPink']
+finishing_stacks = [12187, 7813, 10000, 10000, 10000, 10000]
+
+[5]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 5cJs', 'd dh p2 AhAs', 'd dh p3 6c9h', 'd dh p4 JdTc', 'd dh p5 KdJh', 'd dh p6 3dKc', 'p3 f', 'p4 f', 'p5 cbr 210', 'p6 f', 'p1 f', 'p2 cbr 1050', 'p5 f']
+hand = 5
+players = ['Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown']
+finishing_stacks = [9950, 10260, 10000, 10000, 9790, 10000]
+
+[6]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 6c2s', 'd dh p2 8h9s', 'd dh p3 2h7h', 'd dh p4 Kd4c', 'd dh p5 6sJh', 'd dh p6 5cQd', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 f']
+hand = 6
+players = ['MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus']
+finishing_stacks = [9950, 10050, 10000, 10000, 10000, 10000]
+
+[7]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 QhAc', 'd dh p2 3cKc', 'd dh p3 JsJc', 'd dh p4 6h3d', 'd dh p5 AsTh', 'd dh p6 9hTs', 'p3 cbr 210', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 1050', 'p2 f', 'p3 cc', 'd db 5s6dTc', 'p1 cc', 'p3 cbr 880', 'p1 f']
+hand = 7
+players = ['MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus', 'MrBlue']
+finishing_stacks = [8950, 9900, 11150, 10000, 10000, 10000]
+
+[8]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 5hAs', 'd dh p2 4dQh', 'd dh p3 TsKs', 'd dh p4 6hJh', 'd dh p5 Th8d', 'd dh p6 9s3h', 'p3 cbr 225', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+hand = 8
+players = ['MrWhite', 'MrPink', 'MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde']
+finishing_stacks = [9950, 9900, 10150, 10000, 10000, 10000]
+
+[9]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 4dAh', 'd dh p2 4hQc', 'd dh p3 JsKd', 'd dh p4 2hKs', 'd dh p5 Jh6s', 'd dh p6 Kh8s', 'p3 cbr 200', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+hand = 9
+players = ['MrPink', 'MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite']
+finishing_stacks = [9950, 9900, 10150, 10000, 10000, 10000]
+
+[10]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 3s9s', 'd dh p2 4hAh', 'd dh p3 Jd7h', 'd dh p4 Qc9c', 'd dh p5 Js5s', 'd dh p6 Th4d', 'p3 f', 'p4 cbr 250', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'd db 6dKc7c', 'p2 cc', 'p4 cbr 375', 'p2 f']
+hand = 10
+players = ['MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite', 'MrPink']
+finishing_stacks = [9950, 9750, 10000, 10300, 10000, 10000]
+
+[11]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 4d5d', 'd dh p2 7d7h', 'd dh p3 KhJs', 'd dh p4 9cKs', 'd dh p5 Jh3c', 'd dh p6 2h8s', 'p3 cbr 250', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 1450', 'p2 f', 'p3 f']
+hand = 11
+players = ['Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown']
+finishing_stacks = [10350, 9900, 9750, 10000, 10000, 10000]
+
+[12]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 6dAs', 'd dh p2 Ks4s', 'd dh p3 Kc6h', 'd dh p4 6cTs', 'd dh p5 Ah5c', 'd dh p6 2d8h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cc', 'p2 cc', 'd db 9h2h8d', 'p1 cc', 'p2 cc', 'd db 9d', 'p1 cc', 'p2 cc', 'd db 8s', 'p1 cbr 100', 'p2 f']
+hand = 12
+players = ['MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus']
+finishing_stacks = [10100, 9900, 10000, 10000, 10000, 10000]
+
+[13]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 As9c', 'd dh p2 8hAh', 'd dh p3 6h4h', 'd dh p4 7c6s', 'd dh p5 Td9d', 'd dh p6 7h8c', 'p3 f', 'p4 f', 'p5 cbr 200', 'p6 f', 'p1 f', 'p2 cc', 'd db QdTh2d', 'p2 cc', 'p5 cbr 225', 'p2 f']
+hand = 13
+players = ['MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus', 'MrBlue']
+finishing_stacks = [9950, 9800, 10000, 10000, 10250, 10000]
+
+[14]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 KdJc', 'd dh p2 3s9h', 'd dh p3 Jh3c', 'd dh p4 Kh2d', 'd dh p5 AsQc', 'd dh p6 4cAh', 'p3 f', 'p4 f', 'p5 cbr 225', 'p6 f', 'p1 f', 'p2 f']
+hand = 14
+players = ['MrWhite', 'MrPink', 'MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde']
+finishing_stacks = [9950, 9900, 10000, 10000, 10150, 10000]
+
+[15]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 7s4h', 'd dh p2 4c2s', 'd dh p3 JdQd', 'd dh p4 4s7c', 'd dh p5 As2d', 'd dh p6 6d9h', 'p3 cbr 200', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+hand = 15
+players = ['MrPink', 'MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite']
+finishing_stacks = [9950, 9900, 10150, 10000, 10000, 10000]
+
+[16]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 6dQc', 'd dh p2 7sTd', 'd dh p3 6cAd', 'd dh p4 5d5h', 'd dh p5 Kh3h', 'd dh p6 9c2c', 'p3 f', 'p4 cbr 250', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+hand = 16
+players = ['MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite', 'MrPink']
+finishing_stacks = [9950, 9900, 10000, 10150, 10000, 10000]
+
+[17]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 5cAc', 'd dh p2 5hQd', 'd dh p3 3d2h', 'd dh p4 TcKc', 'd dh p5 6hAh', 'd dh p6 2dTs', 'p3 f', 'p4 cbr 250', 'p5 f', 'p6 f', 'p1 cbr 1150', 'p2 f', 'p4 cc', 'd db 8d2c4s', 'p1 cc', 'p4 cc', 'd db Jh', 'p1 cc', 'p4 cbr 1300', 'p1 cbr 3800', 'p4 f']
+hand = 17
+players = ['Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown']
+finishing_stacks = [12550, 9900, 10000, 7550, 10000, 10000]
+
+[18]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 TsQc', 'd dh p2 Kd4d', 'd dh p3 6d6s', 'd dh p4 8s6c', 'd dh p5 7cJs', 'd dh p6 Qs4h', 'p3 cbr 250', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+hand = 18
+players = ['MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus']
+finishing_stacks = [9950, 9900, 10150, 10000, 10000, 10000]
+
+[19]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 Ah5s', 'd dh p2 AsQs', 'd dh p3 3c3s', 'd dh p4 6d8d', 'd dh p5 7dAd', 'd dh p6 5d3d', 'p3 f', 'p4 f', 'p5 cbr 250', 'p6 f', 'p1 f', 'p2 cbr 1000', 'p5 cbr 2091', 'p2 cc', 'd db Ks2hTh', 'p2 cc', 'p5 cbr 1058', 'p2 cc', 'd db 8c', 'p2 cc', 'p5 cbr 3174', 'p2 f']
+hand = 19
+players = ['MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus', 'MrBlue']
+finishing_stacks = [9950, 6851, 10000, 10000, 13199, 10000]
+
+[20]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 Qc3d', 'd dh p2 5d7s', 'd dh p3 3hTs', 'd dh p4 8d5h', 'd dh p5 Tc6c', 'd dh p6 8hJh', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 250', 'p1 f', 'p2 f']
+hand = 20
+players = ['MrWhite', 'MrPink', 'MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde']
+finishing_stacks = [9950, 9900, 10000, 10000, 10000, 10150]
+
+[21]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 5sJh', 'd dh p2 Qh6h', 'd dh p3 8c2c', 'd dh p4 8dAh', 'd dh p5 AsKd', 'd dh p6 8h4s', 'p3 f', 'p4 f', 'p5 cbr 250', 'p6 f', 'p1 f', 'p2 cc', 'd db Ks4d5c', 'p2 cc', 'p5 cbr 300', 'p2 f']
+hand = 21
+players = ['MrPink', 'MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite']
+finishing_stacks = [9950, 9750, 10000, 10000, 10300, 10000]
+
+[22]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 4dJd', 'd dh p2 Ks2c', 'd dh p3 7cQd', 'd dh p4 5sTd', 'd dh p5 As7h', 'd dh p6 QsJs', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 250', 'p1 f', 'p2 f']
+hand = 22
+players = ['MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite', 'MrPink']
+finishing_stacks = [9950, 9900, 10000, 10000, 10000, 10150]
+
+[23]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 Qh2h', 'd dh p2 6d2d', 'd dh p3 3h8h', 'd dh p4 Ah6s', 'd dh p5 8d9c', 'd dh p6 TdAd', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 250', 'p1 f', 'p2 cbr 1000', 'p6 cc', 'd db 8c4d9s', 'p2 cc', 'p6 cc', 'd db Qd', 'p2 cbr 1125', 'p6 cc', 'd db 4h', 'p2 cbr 7875', 'p6 f']
+hand = 23
+players = ['Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown']
+finishing_stacks = [9950, 12175, 10000, 10000, 10000, 7875]
+
+[24]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 5sKs', 'd dh p2 4s9c', 'd dh p3 4cAs', 'd dh p4 4d2d', 'd dh p5 JdQh', 'd dh p6 Ah9h', 'p3 f', 'p4 f', 'p5 cbr 250', 'p6 cbr 900', 'p1 f', 'p2 f', 'p5 f']
+hand = 24
+players = ['MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus']
+finishing_stacks = [9950, 9900, 10000, 10000, 9750, 10400]
+
+[25]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 5c3s', 'd dh p2 5d7c', 'd dh p3 9d9c', 'd dh p4 7s2d', 'd dh p5 Ks7h', 'd dh p6 2cTs', 'p3 cbr 210', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+hand = 25
+players = ['MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus', 'MrBlue']
+finishing_stacks = [9950, 9900, 10150, 10000, 10000, 10000]
+
+[26]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 Jc5c', 'd dh p2 Td2s', 'd dh p3 Ah7h', 'd dh p4 5s3s', 'd dh p5 TcTh', 'd dh p6 Jh6h', 'p3 cbr 225', 'p4 f', 'p5 cc', 'p6 f', 'p1 f', 'p2 f', 'd db 9s2h4s', 'p3 cbr 300', 'p5 cc', 'd db Kc', 'p3 cc', 'p5 cbr 850', 'p3 f']
+hand = 26
+players = ['MrWhite', 'MrPink', 'MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde']
+finishing_stacks = [9950, 9900, 9475, 10000, 10675, 10000]
+
+[27]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 3sTd', 'd dh p2 6c8c', 'd dh p3 TsKs', 'd dh p4 8s5c', 'd dh p5 Kh2c', 'd dh p6 8h6h', 'p3 cbr 200', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'd db AdQdKc', 'p2 cc', 'p3 cbr 225', 'p2 f']
+hand = 27
+players = ['MrPink', 'MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite']
+finishing_stacks = [9950, 9800, 10250, 10000, 10000, 10000]
+
+[28]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 3sKd', 'd dh p2 6s4s', 'd dh p3 Jc6h', 'd dh p4 2s7h', 'd dh p5 KhAc', 'd dh p6 7dQh', 'p3 f', 'p4 f', 'p5 cbr 225', 'p6 f', 'p1 f', 'p2 cc', 'd db Qs3cKc', 'p2 cc', 'p5 cbr 375', 'p2 f']
+hand = 28
+players = ['MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite', 'MrPink']
+finishing_stacks = [9950, 9775, 10000, 10000, 10275, 10000]
+
+[29]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 8h4h', 'd dh p2 3hKc', 'd dh p3 4s6c', 'd dh p4 5s7h', 'd dh p5 6d9h', 'd dh p6 AsAh', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 275', 'p1 f', 'p2 f']
+hand = 29
+players = ['Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown']
+finishing_stacks = [9950, 9900, 10000, 10000, 10000, 10150]
+
+[30]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 Kc6h', 'd dh p2 4s9c', 'd dh p3 Th6d', 'd dh p4 9hKd', 'd dh p5 5d4c', 'd dh p6 6sKh', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cc', 'p2 cc', 'd db Jh3s8c', 'p1 cc', 'p2 cbr 150', 'p1 f']
+hand = 30
+players = ['MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus']
+finishing_stacks = [9900, 10100, 10000, 10000, 10000, 10000]
+
+[31]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 Jh9s', 'd dh p2 5hJc', 'd dh p3 Tc5d', 'd dh p4 5cAd', 'd dh p5 Kh3h', 'd dh p6 Jd2h', 'p3 f', 'p4 f', 'p5 cbr 200', 'p6 f', 'p1 f', 'p2 cc', 'd db 2cTsQs', 'p2 cc', 'p5 cbr 225', 'p2 f']
+hand = 31
+players = ['MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus', 'MrBlue']
+finishing_stacks = [9950, 9800, 10000, 10000, 10250, 10000]
+
+[32]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 5hAh', 'd dh p2 8h2s', 'd dh p3 Th7h', 'd dh p4 Ad9s', 'd dh p5 TcQd', 'd dh p6 2cTd', 'p3 f', 'p4 f', 'p5 cbr 225', 'p6 f', 'p1 cbr 950', 'p2 f', 'p5 f']
+hand = 32
+players = ['MrWhite', 'MrPink', 'MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde']
+finishing_stacks = [10325, 9900, 10000, 10000, 9775, 10000]
+
+[33]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 QsJd', 'd dh p2 3d6d', 'd dh p3 Kh8d', 'd dh p4 5s4c', 'd dh p5 6cAh', 'd dh p6 8sAd', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 225', 'p1 cc', 'p2 cc', 'd db 7dAsJs', 'p1 cc', 'p2 cc', 'p6 cc', 'd db 8c', 'p1 cc', 'p2 cc', 'p6 cbr 450', 'p1 f', 'p2 f']
+hand = 33
+players = ['MrPink', 'MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite']
+finishing_stacks = [9775, 9775, 10000, 10000, 10000, 10450]
+
+[34]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 Kd2h', 'd dh p2 5d5s', 'd dh p3 JhJs', 'd dh p4 Th2d', 'd dh p5 2s9h', 'd dh p6 2cAh', 'p3 cbr 225', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'd db 6hJcQc', 'p2 cc', 'p3 cbr 250', 'p2 f']
+hand = 34
+players = ['MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite', 'MrPink']
+finishing_stacks = [9950, 9775, 10275, 10000, 10000, 10000]
+
+[35]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 Qc4s', 'd dh p2 3s8d', 'd dh p3 4h6c', 'd dh p4 Qs3d', 'd dh p5 Jc9c', 'd dh p6 9s5d', 'p3 f', 'p4 f', 'p5 cbr 210', 'p6 f', 'p1 f', 'p2 f']
+hand = 35
+players = ['Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown']
+finishing_stacks = [9950, 9900, 10000, 10000, 10150, 10000]
+
+[36]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 Td4s', 'd dh p2 QcKd', 'd dh p3 5hAs', 'd dh p4 5s9d', 'd dh p5 4h4d', 'd dh p6 QdAh', 'p3 f', 'p4 f', 'p5 cbr 250', 'p6 cc', 'p1 f', 'p2 cc', 'd db 7c9cAc', 'p2 cc', 'p5 cc', 'p6 cc', 'd db Ks', 'p2 cc', 'p5 cc', 'p6 cc', 'd db Ts', 'p2 cc', 'p5 cbr 600', 'p6 f', 'p2 cc', 'p5 sm 4h4d', 'p2 sm QcKd']
+hand = 36
+players = ['MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus']
+finishing_stacks = [9950, 11150, 10000, 10000, 9150, 9750]
+
+[37]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 Ts3s', 'd dh p2 5c3d', 'd dh p3 6d9c', 'd dh p4 9sJd', 'd dh p5 8dAs', 'd dh p6 4h7d', 'p3 f', 'p4 f', 'p5 cbr 225', 'p6 f', 'p1 f', 'p2 f']
+hand = 37
+players = ['MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus', 'MrBlue']
+finishing_stacks = [9950, 9900, 10000, 10000, 10150, 10000]
+
+[38]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 Ts6h', 'd dh p2 3hKs', 'd dh p3 9c5h', 'd dh p4 Kc6c', 'd dh p5 JcKd', 'd dh p6 5d6s', 'p3 f', 'p4 cbr 200', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+hand = 38
+players = ['MrWhite', 'MrPink', 'MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde']
+finishing_stacks = [9950, 9900, 10000, 10150, 10000, 10000]
+
+[39]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 4sAs', 'd dh p2 Kc2c', 'd dh p3 3hJh', 'd dh p4 8hJs', 'd dh p5 9hQd', 'd dh p6 6sKh', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 300', 'p2 cc', 'd db 4d3d6c', 'p1 cc', 'p2 cc', 'd db 8c', 'p1 cc', 'p2 cbr 450', 'p1 cc', 'd db Jd', 'p1 cc', 'p2 cc', 'p1 sm 4sAs', 'p2 sm']
+hand = 39
+players = ['MrPink', 'MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite']
+finishing_stacks = [10750, 9250, 10000, 10000, 10000, 10000]
+
+[40]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 7cKc', 'd dh p2 6cQs', 'd dh p3 AcKd', 'd dh p4 2c5s', 'd dh p5 Qd8d', 'd dh p6 9d6h', 'p3 cbr 225', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+hand = 40
+players = ['MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite', 'MrPink']
+finishing_stacks = [9950, 9900, 10150, 10000, 10000, 10000]
+
+[41]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 AcKs', 'd dh p2 5c2s', 'd dh p3 Jd3s', 'd dh p4 2dAd', 'd dh p5 4dQc', 'd dh p6 3cJh', 'p3 f', 'p4 cbr 225', 'p5 f', 'p6 f', 'p1 cbr 1325', 'p2 f', 'p4 f']
+hand = 41
+players = ['Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown']
+finishing_stacks = [10325, 9900, 10000, 9775, 10000, 10000]
+
+[42]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 Qs9s', 'd dh p2 Ac2c', 'd dh p3 Tc2d', 'd dh p4 JdQd', 'd dh p5 Ks7s', 'd dh p6 9d7h', 'p3 f', 'p4 cbr 210', 'p5 f', 'p6 f', 'p1 cc', 'p2 cc', 'd db 3cTsQh', 'p1 cc', 'p2 cc', 'p4 cbr 400', 'p1 cc', 'p2 f', 'd db 4h', 'p1 cc', 'p4 cbr 1000', 'p1 f']
+hand = 42
+players = ['MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus']
+finishing_stacks = [9390, 9790, 10000, 10820, 10000, 10000]
+
+[43]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 8dKc', 'd dh p2 JhJd', 'd dh p3 3h9s', 'd dh p4 TcJc', 'd dh p5 Kd7h', 'd dh p6 KsTd', 'p3 f', 'p4 cbr 225', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'd db 2sAhQc', 'p2 cc', 'p4 cbr 250', 'p2 cc', 'd db 9d', 'p2 cc', 'p4 cbr 750', 'p2 f']
+hand = 43
+players = ['MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus', 'MrBlue']
+finishing_stacks = [9950, 9525, 10000, 10525, 10000, 10000]
+
+[44]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 4cTc', 'd dh p2 Kc4h', 'd dh p3 KhAs', 'd dh p4 Ad3s', 'd dh p5 5sKd', 'd dh p6 6h3h', 'p3 cbr 225', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+hand = 44
+players = ['MrWhite', 'MrPink', 'MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde']
+finishing_stacks = [9950, 9900, 10150, 10000, 10000, 10000]
+
+[45]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 3dAs', 'd dh p2 5s6d', 'd dh p3 2d6s', 'd dh p4 AdQs', 'd dh p5 Qd8h', 'd dh p6 TcJd', 'p3 f', 'p4 cbr 225', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+hand = 45
+players = ['MrPink', 'MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite']
+finishing_stacks = [9950, 9900, 10000, 10150, 10000, 10000]
+
+[46]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 8s2h', 'd dh p2 TsJc', 'd dh p3 9dAh', 'd dh p4 6h7d', 'd dh p5 4cQc', 'd dh p6 JsKc', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 250', 'p1 f', 'p2 cc', 'd db 7c2d5s', 'p2 cc', 'p6 cc', 'd db Qs', 'p2 cbr 137', 'p6 cc', 'd db 6d', 'p2 cbr 412', 'p6 f']
+hand = 46
+players = ['MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite', 'MrPink']
+finishing_stacks = [9950, 10437, 10000, 10000, 10000, 9613]
+
+[47]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 9d7h', 'd dh p2 Qd4h', 'd dh p3 9c4c', 'd dh p4 6s6d', 'd dh p5 3h2d', 'd dh p6 Qc3d', 'p3 f', 'p4 cbr 225', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+hand = 47
+players = ['Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown']
+finishing_stacks = [9950, 9900, 10000, 10150, 10000, 10000]
+
+[48]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 Kh8s', 'd dh p2 7h3d', 'd dh p3 3hJc', 'd dh p4 TdAc', 'd dh p5 2sAd', 'd dh p6 2dAh', 'p3 f', 'p4 cbr 210', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+hand = 48
+players = ['MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus']
+finishing_stacks = [9950, 9900, 10000, 10150, 10000, 10000]
+
+[49]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 7c6d', 'd dh p2 6c4s', 'd dh p3 9s2d', 'd dh p4 Tc9h', 'd dh p5 7hTs', 'd dh p6 3s2h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 f']
+hand = 49
+players = ['MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus', 'MrBlue']
+finishing_stacks = [9950, 10050, 10000, 10000, 10000, 10000]
+
+[50]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 9s2d', 'd dh p2 3d7c', 'd dh p3 TsJs', 'd dh p4 9h7s', 'd dh p5 AsQs', 'd dh p6 3c4c', 'p3 cbr 225', 'p4 f', 'p5 cc', 'p6 f', 'p1 f', 'p2 f', 'd db Kd5s6d', 'p3 cbr 400', 'p5 f']
+hand = 50
+players = ['MrWhite', 'MrPink', 'MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde']
+finishing_stacks = [9950, 9900, 10375, 10000, 9775, 10000]
+
+[51]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 KhQh', 'd dh p2 8d9s', 'd dh p3 8c6h', 'd dh p4 2d6d', 'd dh p5 7cAh', 'd dh p6 5h7d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 300', 'p2 cc', 'd db 9d9hKd', 'p1 cbr 150', 'p2 cbr 450', 'p1 cbr 1150', 'p2 cc', 'd db 2s', 'p1 cc', 'p2 cbr 850', 'p1 cc', 'd db Kc', 'p1 cbr 3000', 'p2 cc', 'p1 sm KhQh', 'p2 sm']
+hand = 51
+players = ['MrPink', 'MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite']
+finishing_stacks = [15300, 4700, 10000, 10000, 10000, 10000]
+
+[52]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 9cQc', 'd dh p2 6sTd', 'd dh p3 Qh7c', 'd dh p4 Ad9d', 'd dh p5 9sQd', 'd dh p6 6h2d', 'p3 f', 'p4 cbr 250', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+hand = 52
+players = ['MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite', 'MrPink']
+finishing_stacks = [9950, 9900, 10000, 10150, 10000, 10000]
+
+[53]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 Jc6d', 'd dh p2 9c8c', 'd dh p3 8h2d', 'd dh p4 5cTc', 'd dh p5 9s2h', 'd dh p6 5h2c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 f']
+hand = 53
+players = ['Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown']
+finishing_stacks = [9950, 10050, 10000, 10000, 10000, 10000]
+
+[54]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 Qs2s', 'd dh p2 Ks6c', 'd dh p3 8c7s', 'd dh p4 Qc7c', 'd dh p5 Ah2c', 'd dh p6 6d5c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cc', 'p2 cc', 'd db 8d3h4c', 'p1 cc', 'p2 cc', 'd db 5s', 'p1 cbr 150', 'p2 cc', 'd db Ts', 'p1 cbr 375', 'p2 f']
+hand = 54
+players = ['MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus']
+finishing_stacks = [10250, 9750, 10000, 10000, 10000, 10000]
+
+[55]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 Qd3s', 'd dh p2 Jd3c', 'd dh p3 ThAd', 'd dh p4 8s8d', 'd dh p5 4c7c', 'd dh p6 7dKc', 'p3 cbr 210', 'p4 cc', 'p5 f', 'p6 f', 'p1 f', 'p2 f', 'd db 6h7s3h', 'p3 cc', 'p4 cbr 285', 'p3 f']
+hand = 55
+players = ['MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus', 'MrBlue']
+finishing_stacks = [9950, 9900, 9790, 10360, 10000, 10000]
+
+[56]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 8hKh', 'd dh p2 8c3s', 'd dh p3 Ah5c', 'd dh p4 TsAc', 'd dh p5 KsJd', 'd dh p6 7c6d', 'p3 f', 'p4 cbr 225', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+hand = 56
+players = ['MrWhite', 'MrPink', 'MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde']
+finishing_stacks = [9950, 9900, 10000, 10150, 10000, 10000]
+
+[57]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 AhQd', 'd dh p2 4d7d', 'd dh p3 3h5h', 'd dh p4 4s4h', 'd dh p5 7cTh', 'd dh p6 Jd9d', 'p3 f', 'p4 cbr 225', 'p5 f', 'p6 cc', 'p1 cbr 1300', 'p2 f', 'p4 cc', 'p6 cc', 'd db QcTd9c', 'p1 cc', 'p4 cc', 'p6 cc', 'd db 9h', 'p1 cbr 1300', 'p4 f', 'p6 cc', 'd db 8h', 'p1 cc', 'p6 cbr 2600', 'p1 cc', 'p6 sm Jd9d', 'p1 sm']
+hand = 57
+players = ['MrPink', 'MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite']
+finishing_stacks = [4800, 9900, 10000, 8700, 10000, 16600]
+
+[58]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 9d5c', 'd dh p2 Tc7d', 'd dh p3 ThKd', 'd dh p4 3d4d', 'd dh p5 Kh9h', 'd dh p6 AdJh', 'p3 f', 'p4 f', 'p5 cbr 225', 'p6 cbr 700', 'p1 f', 'p2 f', 'p5 f']
+hand = 58
+players = ['MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite', 'MrPink']
+finishing_stacks = [9950, 9900, 10000, 10000, 9775, 10375]
+
+[59]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 8s4s', 'd dh p2 4c5s', 'd dh p3 3h2c', 'd dh p4 9sJs', 'd dh p5 Kd5d', 'd dh p6 8d2d', 'p3 f', 'p4 cbr 225', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'd db 6hAcTc', 'p2 cc', 'p4 cc', 'd db 4d', 'p2 cc', 'p4 cbr 250', 'p2 cbr 1000', 'p4 f']
+hand = 59
+players = ['Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown']
+finishing_stacks = [9950, 10525, 10000, 9525, 10000, 10000]
+
+[60]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 7h8d', 'd dh p2 Js9c', 'd dh p3 JhTh', 'd dh p4 9s7d', 'd dh p5 4hAs', 'd dh p6 Qh2h', 'p3 cbr 287', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+hand = 60
+players = ['MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus']
+finishing_stacks = [9950, 9900, 10150, 10000, 10000, 10000]
+
+[61]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 KdQs', 'd dh p2 AhKs', 'd dh p3 4d7s', 'd dh p4 KhTd', 'd dh p5 Js8c', 'd dh p6 6c5s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 300', 'p2 cbr 900', 'p1 cc', 'd db 3hQd7d', 'p1 cc', 'p2 cbr 800', 'p1 cc', 'd db 8h', 'p1 cc', 'p2 cc', 'd db 6d', 'p1 cbr 865', 'p2 f']
+hand = 61
+players = ['MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus', 'MrBlue']
+finishing_stacks = [11700, 8300, 10000, 10000, 10000, 10000]
+
+[62]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 4s8c', 'd dh p2 6h7s', 'd dh p3 2dKh', 'd dh p4 6sKc', 'd dh p5 Td7c', 'd dh p6 6c3d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 f']
+hand = 62
+players = ['MrWhite', 'MrPink', 'MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde']
+finishing_stacks = [9950, 10050, 10000, 10000, 10000, 10000]
+
+[63]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 8s3d', 'd dh p2 Ah9h', 'd dh p3 6c7h', 'd dh p4 Ts3c', 'd dh p5 4cJc', 'd dh p6 5h3h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 f']
+hand = 63
+players = ['MrPink', 'MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite']
+finishing_stacks = [9950, 10050, 10000, 10000, 10000, 10000]
+
+[64]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 3c9s', 'd dh p2 Jh5d', 'd dh p3 9cAh', 'd dh p4 6s4c', 'd dh p5 Ks9d', 'd dh p6 7d6c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 f']
+hand = 64
+players = ['MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite', 'MrPink']
+finishing_stacks = [9950, 10050, 10000, 10000, 10000, 10000]
+
+[65]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 4sJd', 'd dh p2 8sQc', 'd dh p3 Ts6h', 'd dh p4 As9d', 'd dh p5 3d6c', 'd dh p6 7h2h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 f']
+hand = 65
+players = ['Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown']
+finishing_stacks = [9950, 10050, 10000, 10000, 10000, 10000]
+
+[66]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 5h7d', 'd dh p2 4c6d', 'd dh p3 Kh3s', 'd dh p4 Qd4h', 'd dh p5 2c5c', 'd dh p6 9c8d', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 225', 'p1 f', 'p2 f']
+hand = 66
+players = ['MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus']
+finishing_stacks = [9950, 9900, 10000, 10000, 10000, 10150]
+
+[67]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 7dJc', 'd dh p2 4c3h', 'd dh p3 KcKs', 'd dh p4 5hTd', 'd dh p5 8hAd', 'd dh p6 8s3d', 'p3 cbr 210', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+hand = 67
+players = ['MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus', 'MrBlue']
+finishing_stacks = [9950, 9900, 10150, 10000, 10000, 10000]
+
+[68]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 6s2c', 'd dh p2 Qs9h', 'd dh p3 8d4d', 'd dh p4 Qh6h', 'd dh p5 8h7c', 'd dh p6 5s7d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 f']
+hand = 68
+players = ['MrWhite', 'MrPink', 'MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde']
+finishing_stacks = [9950, 10050, 10000, 10000, 10000, 10000]
+
+[69]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 8d2d', 'd dh p2 Qc5s', 'd dh p3 Qs6c', 'd dh p4 Js7c', 'd dh p5 9hKs', 'd dh p6 2s5c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 f']
+hand = 69
+players = ['MrPink', 'MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite']
+finishing_stacks = [9950, 10050, 10000, 10000, 10000, 10000]
+
+[70]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 ThJd', 'd dh p2 Tc6c', 'd dh p3 Qc9s', 'd dh p4 2hKh', 'd dh p5 6hAd', 'd dh p6 6sTs', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 250', 'p1 cc', 'p2 cc', 'd db 3dTd9d', 'p1 cc', 'p2 cc', 'p6 cc', 'd db 7s', 'p1 cc', 'p2 cc', 'p6 cc', 'd db Ac', 'p1 cc', 'p2 cc', 'p6 cc', 'p1 sm ThJd', 'p2 sm', 'p6 sm']
+hand = 70
+players = ['MrBrown', 'Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite', 'MrPink']
+finishing_stacks = [10500, 9750, 10000, 10000, 10000, 9750]
+
+[71]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 2d5c', 'd dh p2 6c6d', 'd dh p3 Jh9s', 'd dh p4 8d8s', 'd dh p5 Js3s', 'd dh p6 AhQc', 'p3 f', 'p4 cbr 225', 'p5 f', 'p6 cc', 'p1 f', 'p2 cc', 'd db 5dTd7c', 'p2 cc', 'p4 cbr 350', 'p6 f', 'p2 f']
+hand = 71
+players = ['Pluribus', 'MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown']
+finishing_stacks = [9950, 9775, 10000, 10500, 10000, 9775]
+
+[72]
+variant = 'NT'
+ante_trimming_status = true
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50, 100, 0, 0, 0, 0]
+min_bet = 100
+starting_stacks = [10000, 10000, 10000, 10000, 10000, 10000]
+actions = ['d dh p1 Kc7s', 'd dh p2 8h2d', 'd dh p3 Tc3c', 'd dh p4 Kh2h', 'd dh p5 6cQh', 'd dh p6 7cAs', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 200', 'p1 f', 'p2 f']
+hand = 72
+players = ['MrBlue', 'MrBlonde', 'MrWhite', 'MrPink', 'MrBrown', 'Pluribus']
+finishing_stacks = [9950, 9900, 10000, 10000, 10000, 10150]

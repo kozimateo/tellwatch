@@ -1,0 +1,1282 @@
+{
+  "hands_read": 10000,
+  "hands_used": 10000,
+  "decisions": 112306,
+  "real_time": false,
+  "calibration_rate": 0.63905,
+  "calibration_scale": 1.0,
+  "settings": {
+    "flag_z": 4.0,
+    "watch_z": 2.5,
+    "min_decisions": 150,
+    "pair_min_decisions": 40,
+    "pair_q": 0.001,
+    "pair_min_z": 4.5,
+    "change_q": 0.01,
+    "change_min_z": 4.0,
+    "permutations": 300,
+    "seed": 1
+  },
+  "players": [
+    {
+      "player": "MrBlue",
+      "hands": 9121,
+      "decisions": 18848,
+      "win_bb100": 16.45,
+      "z": 7.179,
+      "z_calibrated": 0.918,
+      "p": 0.17934204464546494,
+      "channel_z": {
+        "face": 6.887,
+        "raise": 1.585,
+        "open": 3.85
+      },
+      "status": "clear",
+      "reasons": [],
+      "change_start_time": 3463.0,
+      "change_z": 0.865,
+      "change_q": 0.8295
+    },
+    {
+      "player": "Hattori",
+      "hands": 1365,
+      "decisions": 2574,
+      "win_bb100": 3.41,
+      "z": 3.123,
+      "z_calibrated": 0.789,
+      "p": 0.21520175282923115,
+      "channel_z": {
+        "face": 1.65,
+        "raise": 0.799,
+        "open": 2.545
+      },
+      "status": "clear",
+      "reasons": [],
+      "change_start_time": 4427.0,
+      "change_z": 1.386,
+      "change_q": 0.7339
+    },
+    {
+      "player": "Pluribus",
+      "hands": 10000,
+      "decisions": 18677,
+      "win_bb100": -7.09,
+      "z": 7.037,
+      "z_calibrated": 0.586,
+      "p": 0.27883611792979984,
+      "channel_z": {
+        "face": 7.255,
+        "raise": 1.91,
+        "open": 3.539
+      },
+      "status": "clear",
+      "reasons": [],
+      "change_start_time": 1302.0,
+      "change_z": 1.651,
+      "change_q": 0.7339
+    },
+    {
+      "player": "ORen",
+      "hands": 771,
+      "decisions": 1403,
+      "win_bb100": 2.6,
+      "z": 1.991,
+      "z_calibrated": 0.142,
+      "p": 0.44356637165374324,
+      "channel_z": {
+        "face": 2.577,
+        "raise": 0.109,
+        "open": 0.812
+      },
+      "status": "clear",
+      "reasons": [],
+      "change_start_time": 1302.0,
+      "change_z": 0.594,
+      "change_q": 0.8638
+    },
+    {
+      "player": "Bill",
+      "hands": 6713,
+      "decisions": 12863,
+      "win_bb100": -3.44,
+      "z": 5.225,
+      "z_calibrated": 0.0,
+      "p": 0.5,
+      "channel_z": {
+        "face": 3.419,
+        "raise": 2.516,
+        "open": 3.307
+      },
+      "status": "clear",
+      "reasons": [],
+      "change_start_time": 1919.0,
+      "change_z": 2.473,
+      "change_q": 0.2907
+    },
+    {
+      "player": "Joe",
+      "hands": 1535,
+      "decisions": 2661,
+      "win_bb100": -18.36,
+      "z": 2.17,
+      "z_calibrated": -0.242,
+      "p": 0.5956388219297116,
+      "channel_z": {
+        "face": 1.5,
+        "raise": 1.018,
+        "open": 1.284
+      },
+      "status": "clear",
+      "reasons": [],
+      "change_start_time": 9567.0,
+      "change_z": 2.023,
+      "change_q": 0.4186
+    },
+    {
+      "player": "MrOrange",
+      "hands": 7512,
+      "decisions": 12842,
+      "win_bb100": -12.12,
+      "z": 4.696,
+      "z_calibrated": -0.289,
+      "p": 0.6136370023269724,
+      "channel_z": {
+        "face": 5.5,
+        "raise": 3.776,
+        "open": 0.759
+      },
+      "status": "clear",
+      "reasons": [],
+      "change_start_time": 7310.0,
+      "change_z": 1.626,
+      "change_q": 0.7339
+    },
+    {
+      "player": "MrPink",
+      "hands": 6055,
+      "decisions": 11234,
+      "win_bb100": -2.68,
+      "z": 4.308,
+      "z_calibrated": -0.464,
+      "p": 0.6787951663302464,
+      "channel_z": {
+        "face": 5.21,
+        "raise": 2.114,
+        "open": 1.106
+      },
+      "status": "clear",
+      "reasons": [],
+      "change_start_time": 7566.0,
+      "change_z": 2.585,
+      "change_q": 0.2907
+    },
+    {
+      "player": "MrBrown",
+      "hands": 1378,
+      "decisions": 2544,
+      "win_bb100": 15.02,
+      "z": 1.346,
+      "z_calibrated": -0.874,
+      "p": 0.8089302670770337,
+      "channel_z": {
+        "face": 1.888,
+        "raise": 0.738,
+        "open": 0.074
+      },
+      "status": "clear",
+      "reasons": [],
+      "change_start_time": 8709.0,
+      "change_z": 2.268,
+      "change_q": 0.3907
+    },
+    {
+      "player": "MrBlonde",
+      "hands": 2560,
+      "decisions": 4290,
+      "win_bb100": -10.17,
+      "z": 1.748,
+      "z_calibrated": -0.893,
+      "p": 0.8140732451934234,
+      "channel_z": {
+        "face": 1.808,
+        "raise": 0.14,
+        "open": 0.852
+      },
+      "status": "clear",
+      "reasons": [],
+      "change_start_time": 6915.0,
+      "change_z": 0.665,
+      "change_q": 0.8336
+    },
+    {
+      "player": "Gogo",
+      "hands": 488,
+      "decisions": 1038,
+      "win_bb100": -57.22,
+      "z": 0.44,
+      "z_calibrated": -1.164,
+      "p": 0.8777985046881219,
+      "channel_z": {
+        "face": 1.353,
+        "raise": -0.17,
+        "open": -0.503
+      },
+      "status": "clear",
+      "reasons": [],
+      "change_start_time": 153.0,
+      "change_z": 2.547,
+      "change_q": 0.2907
+    },
+    {
+      "player": "Budd",
+      "hands": 2509,
+      "decisions": 4447,
+      "win_bb100": 28.69,
+      "z": 1.208,
+      "z_calibrated": -1.666,
+      "p": 0.952181342696264,
+      "channel_z": {
+        "face": 1.321,
+        "raise": 0.862,
+        "open": 0.284
+      },
+      "status": "clear",
+      "reasons": [],
+      "change_start_time": 4427.0,
+      "change_z": 0.916,
+      "change_q": 0.8295
+    },
+    {
+      "player": "MrWhite",
+      "hands": 4483,
+      "decisions": 8322,
+      "win_bb100": -7.41,
+      "z": 2.271,
+      "z_calibrated": -1.823,
+      "p": 0.9658277118364662,
+      "channel_z": {
+        "face": 2.104,
+        "raise": 0.802,
+        "open": 1.092
+      },
+      "status": "clear",
+      "reasons": [],
+      "change_start_time": 6915.0,
+      "change_z": 1.062,
+      "change_q": 0.8295
+    },
+    {
+      "player": "Eddie",
+      "hands": 5510,
+      "decisions": 10563,
+      "win_bb100": 12.19,
+      "z": 2.603,
+      "z_calibrated": -2.19,
+      "p": 0.9857468093687816,
+      "channel_z": {
+        "face": 1.888,
+        "raise": 0.847,
+        "open": 1.711
+      },
+      "status": "clear",
+      "reasons": [],
+      "change_start_time": 5398.0,
+      "change_z": 3.122,
+      "change_q": 0.2907
+    }
+  ],
+  "pairs": [
+    {
+      "player": "Budd",
+      "opponent": "Eddie",
+      "decisions": 193,
+      "z": 0.424,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Budd",
+      "opponent": "Pluribus",
+      "decisions": 296,
+      "z": -0.054,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Budd",
+      "opponent": "MrWhite",
+      "decisions": 267,
+      "z": 1.293,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Budd",
+      "opponent": "MrBlue",
+      "decisions": 326,
+      "z": 0.84,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Eddie",
+      "opponent": "MrWhite",
+      "decisions": 176,
+      "z": 0.884,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Eddie",
+      "opponent": "MrBlue",
+      "decisions": 863,
+      "z": 0.712,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Eddie",
+      "opponent": "MrPink",
+      "decisions": 618,
+      "z": 1.361,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Eddie",
+      "opponent": "MrBrown",
+      "decisions": 185,
+      "z": 0.976,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Eddie",
+      "opponent": "MrOrange",
+      "decisions": 467,
+      "z": -0.2,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Eddie",
+      "opponent": "MrBlonde",
+      "decisions": 51,
+      "z": 1.472,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Bill",
+      "opponent": "Budd",
+      "decisions": 246,
+      "z": 0.325,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Bill",
+      "opponent": "Eddie",
+      "decisions": 784,
+      "z": -0.069,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Bill",
+      "opponent": "Pluribus",
+      "decisions": 1188,
+      "z": -0.174,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Bill",
+      "opponent": "MrWhite",
+      "decisions": 271,
+      "z": 0.528,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Bill",
+      "opponent": "Gogo",
+      "decisions": 97,
+      "z": 0.073,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Bill",
+      "opponent": "MrBlue",
+      "decisions": 1287,
+      "z": -0.026,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Bill",
+      "opponent": "MrPink",
+      "decisions": 474,
+      "z": 0.325,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Bill",
+      "opponent": "MrBrown",
+      "decisions": 83,
+      "z": -0.049,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Bill",
+      "opponent": "MrOrange",
+      "decisions": 710,
+      "z": 0.005,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Bill",
+      "opponent": "Hattori",
+      "decisions": 77,
+      "z": -0.06,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Bill",
+      "opponent": "MrBlonde",
+      "decisions": 103,
+      "z": 0.555,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Bill",
+      "opponent": "Joe",
+      "decisions": 210,
+      "z": -0.147,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Pluribus",
+      "opponent": "MrWhite",
+      "decisions": 776,
+      "z": -0.109,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Pluribus",
+      "opponent": "Gogo",
+      "decisions": 89,
+      "z": -0.152,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Pluribus",
+      "opponent": "MrBlue",
+      "decisions": 1627,
+      "z": 1.33,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Pluribus",
+      "opponent": "MrPink",
+      "decisions": 882,
+      "z": -0.053,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Pluribus",
+      "opponent": "MrBrown",
+      "decisions": 201,
+      "z": 0.132,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Pluribus",
+      "opponent": "MrOrange",
+      "decisions": 1024,
+      "z": 0.055,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Pluribus",
+      "opponent": "ORen",
+      "decisions": 171,
+      "z": -0.224,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Pluribus",
+      "opponent": "MrBlonde",
+      "decisions": 242,
+      "z": 1.614,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Pluribus",
+      "opponent": "Joe",
+      "decisions": 157,
+      "z": -0.015,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrWhite",
+      "opponent": "Eddie",
+      "decisions": 206,
+      "z": 0.669,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrWhite",
+      "opponent": "Gogo",
+      "decisions": 107,
+      "z": 0.552,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrWhite",
+      "opponent": "MrBlue",
+      "decisions": 659,
+      "z": 0.262,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrWhite",
+      "opponent": "MrPink",
+      "decisions": 413,
+      "z": -0.052,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrWhite",
+      "opponent": "MrOrange",
+      "decisions": 400,
+      "z": 0.614,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrWhite",
+      "opponent": "Hattori",
+      "decisions": 85,
+      "z": 0.448,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrWhite",
+      "opponent": "MrBlonde",
+      "decisions": 381,
+      "z": 0.304,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Gogo",
+      "opponent": "Eddie",
+      "decisions": 107,
+      "z": 1.206,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Gogo",
+      "opponent": "Bill",
+      "decisions": 87,
+      "z": -0.02,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Gogo",
+      "opponent": "MrWhite",
+      "decisions": 56,
+      "z": 2.213,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrBlue",
+      "opponent": "Budd",
+      "decisions": 421,
+      "z": 0.73,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrBlue",
+      "opponent": "Bill",
+      "decisions": 1277,
+      "z": 0.03,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrBlue",
+      "opponent": "MrWhite",
+      "decisions": 570,
+      "z": 1.589,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrBlue",
+      "opponent": "MrPink",
+      "decisions": 1279,
+      "z": -0.209,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrBlue",
+      "opponent": "MrBrown",
+      "decisions": 196,
+      "z": -0.125,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrBlue",
+      "opponent": "MrBlonde",
+      "decisions": 460,
+      "z": 1.188,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrPink",
+      "opponent": "Eddie",
+      "decisions": 723,
+      "z": 0.323,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrPink",
+      "opponent": "Bill",
+      "decisions": 550,
+      "z": 0.67,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrPink",
+      "opponent": "MrWhite",
+      "decisions": 328,
+      "z": 0.219,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrPink",
+      "opponent": "MrBrown",
+      "decisions": 201,
+      "z": 1.085,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrPink",
+      "opponent": "MrOrange",
+      "decisions": 652,
+      "z": -0.066,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrPink",
+      "opponent": "MrBlonde",
+      "decisions": 183,
+      "z": 0.56,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrBrown",
+      "opponent": "MrBlue",
+      "decisions": 288,
+      "z": 1.111,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrBrown",
+      "opponent": "MrPink",
+      "decisions": 174,
+      "z": 0.57,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrBrown",
+      "opponent": "MrOrange",
+      "decisions": 48,
+      "z": 0.059,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrOrange",
+      "opponent": "Eddie",
+      "decisions": 408,
+      "z": -0.139,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrOrange",
+      "opponent": "Pluribus",
+      "decisions": 1024,
+      "z": 0.65,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrOrange",
+      "opponent": "MrWhite",
+      "decisions": 375,
+      "z": 0.235,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrOrange",
+      "opponent": "MrPink",
+      "decisions": 717,
+      "z": 0.513,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrOrange",
+      "opponent": "MrBrown",
+      "decisions": 75,
+      "z": 0.971,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrOrange",
+      "opponent": "MrBlonde",
+      "decisions": 217,
+      "z": -0.109,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrOrange",
+      "opponent": "Joe",
+      "decisions": 55,
+      "z": 0.743,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "ORen",
+      "opponent": "Bill",
+      "decisions": 104,
+      "z": 1.753,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "ORen",
+      "opponent": "MrOrange",
+      "decisions": 121,
+      "z": 1.393,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Hattori",
+      "opponent": "Bill",
+      "decisions": 100,
+      "z": 1.643,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Hattori",
+      "opponent": "Pluribus",
+      "decisions": 169,
+      "z": 0.433,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Hattori",
+      "opponent": "MrOrange",
+      "decisions": 151,
+      "z": 0.677,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Hattori",
+      "opponent": "ORen",
+      "decisions": 91,
+      "z": 1.141,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrBlonde",
+      "opponent": "Eddie",
+      "decisions": 126,
+      "z": 0.315,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrBlonde",
+      "opponent": "Pluribus",
+      "decisions": 274,
+      "z": -0.119,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrBlonde",
+      "opponent": "MrBlue",
+      "decisions": 415,
+      "z": 0.274,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "MrBlonde",
+      "opponent": "MrPink",
+      "decisions": 191,
+      "z": -0.091,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Joe",
+      "opponent": "Eddie",
+      "decisions": 144,
+      "z": 0.883,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Joe",
+      "opponent": "Bill",
+      "decisions": 273,
+      "z": 0.181,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Joe",
+      "opponent": "Pluribus",
+      "decisions": 242,
+      "z": 1.393,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Joe",
+      "opponent": "MrBlue",
+      "decisions": 217,
+      "z": 0.056,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Joe",
+      "opponent": "MrOrange",
+      "decisions": 42,
+      "z": 0.545,
+      "q": 0.9355217654321694,
+      "flagged": false
+    },
+    {
+      "player": "Budd",
+      "opponent": "MrOrange",
+      "decisions": 230,
+      "z": -0.286,
+      "q": 0.9492537087365763,
+      "flagged": false
+    },
+    {
+      "player": "MrBrown",
+      "opponent": "Eddie",
+      "decisions": 159,
+      "z": -0.28,
+      "q": 0.9492537087365763,
+      "flagged": false
+    },
+    {
+      "player": "Bill",
+      "opponent": "ORen",
+      "decisions": 87,
+      "z": -0.428,
+      "q": 0.973036303743264,
+      "flagged": false
+    },
+    {
+      "player": "Pluribus",
+      "opponent": "Eddie",
+      "decisions": 955,
+      "z": -0.52,
+      "q": 0.973036303743264,
+      "flagged": false
+    },
+    {
+      "player": "MrWhite",
+      "opponent": "Budd",
+      "decisions": 284,
+      "z": -0.504,
+      "q": 0.973036303743264,
+      "flagged": false
+    },
+    {
+      "player": "MrBlue",
+      "opponent": "Eddie",
+      "decisions": 873,
+      "z": -0.502,
+      "q": 0.973036303743264,
+      "flagged": false
+    },
+    {
+      "player": "MrBlue",
+      "opponent": "Pluribus",
+      "decisions": 1928,
+      "z": -0.476,
+      "q": 0.973036303743264,
+      "flagged": false
+    },
+    {
+      "player": "MrPink",
+      "opponent": "Pluribus",
+      "decisions": 985,
+      "z": -0.45,
+      "q": 0.973036303743264,
+      "flagged": false
+    },
+    {
+      "player": "MrOrange",
+      "opponent": "ORen",
+      "decisions": 115,
+      "z": -0.5,
+      "q": 0.973036303743264,
+      "flagged": false
+    },
+    {
+      "player": "Hattori",
+      "opponent": "MrBlue",
+      "decisions": 414,
+      "z": -0.39,
+      "q": 0.973036303743264,
+      "flagged": false
+    },
+    {
+      "player": "MrBlonde",
+      "opponent": "Bill",
+      "decisions": 95,
+      "z": -0.5,
+      "q": 0.973036303743264,
+      "flagged": false
+    },
+    {
+      "player": "Eddie",
+      "opponent": "Budd",
+      "decisions": 107,
+      "z": -0.645,
+      "q": 0.9769349029793489,
+      "flagged": false
+    },
+    {
+      "player": "MrBlue",
+      "opponent": "ORen",
+      "decisions": 113,
+      "z": -0.608,
+      "q": 0.9769349029793489,
+      "flagged": false
+    },
+    {
+      "player": "MrOrange",
+      "opponent": "MrBlue",
+      "decisions": 934,
+      "z": -0.64,
+      "q": 0.9769349029793489,
+      "flagged": false
+    },
+    {
+      "player": "ORen",
+      "opponent": "MrBlue",
+      "decisions": 86,
+      "z": -0.606,
+      "q": 0.9769349029793489,
+      "flagged": false
+    },
+    {
+      "player": "ORen",
+      "opponent": "Hattori",
+      "decisions": 165,
+      "z": -0.635,
+      "q": 0.9769349029793489,
+      "flagged": false
+    },
+    {
+      "player": "Pluribus",
+      "opponent": "Hattori",
+      "decisions": 180,
+      "z": -0.733,
+      "q": 0.992367402731725,
+      "flagged": false
+    },
+    {
+      "player": "MrOrange",
+      "opponent": "Bill",
+      "decisions": 743,
+      "z": -0.712,
+      "q": 0.992367402731725,
+      "flagged": false
+    },
+    {
+      "player": "Budd",
+      "opponent": "Bill",
+      "decisions": 246,
+      "z": -0.909,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "Budd",
+      "opponent": "Gogo",
+      "decisions": 78,
+      "z": -1.225,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "Budd",
+      "opponent": "Hattori",
+      "decisions": 86,
+      "z": -1.596,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "Eddie",
+      "opponent": "Bill",
+      "decisions": 935,
+      "z": -0.991,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "Eddie",
+      "opponent": "Pluribus",
+      "decisions": 765,
+      "z": -1.516,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "Eddie",
+      "opponent": "Gogo",
+      "decisions": 125,
+      "z": -0.927,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "Eddie",
+      "opponent": "Joe",
+      "decisions": 258,
+      "z": -2.6,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "Pluribus",
+      "opponent": "Budd",
+      "decisions": 410,
+      "z": -1.145,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "Pluribus",
+      "opponent": "Bill",
+      "decisions": 1050,
+      "z": -2.528,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "MrWhite",
+      "opponent": "Bill",
+      "decisions": 246,
+      "z": -1.834,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "MrWhite",
+      "opponent": "Pluribus",
+      "decisions": 677,
+      "z": -2.418,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "Gogo",
+      "opponent": "Budd",
+      "decisions": 146,
+      "z": -1.076,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "Gogo",
+      "opponent": "Pluribus",
+      "decisions": 114,
+      "z": -1.739,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "MrBlue",
+      "opponent": "MrOrange",
+      "decisions": 894,
+      "z": -1.316,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "MrBlue",
+      "opponent": "Hattori",
+      "decisions": 266,
+      "z": -1.017,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "MrBlue",
+      "opponent": "Joe",
+      "decisions": 312,
+      "z": -1.106,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "MrPink",
+      "opponent": "MrBlue",
+      "decisions": 1092,
+      "z": -2.163,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "MrPink",
+      "opponent": "Joe",
+      "decisions": 147,
+      "z": -1.217,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "MrBrown",
+      "opponent": "Bill",
+      "decisions": 81,
+      "z": -1.416,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "MrBrown",
+      "opponent": "Pluribus",
+      "decisions": 225,
+      "z": -1.621,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "MrOrange",
+      "opponent": "Budd",
+      "decisions": 221,
+      "z": -1.212,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "MrOrange",
+      "opponent": "Hattori",
+      "decisions": 220,
+      "z": -1.26,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "ORen",
+      "opponent": "Pluribus",
+      "decisions": 91,
+      "z": -2.399,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "Hattori",
+      "opponent": "Budd",
+      "decisions": 69,
+      "z": -1.372,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "Hattori",
+      "opponent": "MrWhite",
+      "decisions": 84,
+      "z": -2.075,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "MrBlonde",
+      "opponent": "MrWhite",
+      "decisions": 298,
+      "z": -1.674,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "MrBlonde",
+      "opponent": "MrOrange",
+      "decisions": 201,
+      "z": -0.951,
+      "q": 0.9953376663776562,
+      "flagged": false
+    },
+    {
+      "player": "Joe",
+      "opponent": "MrPink",
+      "decisions": 144,
+      "z": -1.814,
+      "q": 0.9953376663776562,
+      "flagged": false
+    }
+  ]
+}
